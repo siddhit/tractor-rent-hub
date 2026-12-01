@@ -90,6 +90,9 @@ const About = () => {
                   </div>
                 </div>
               </div>
+              <p className="text-sm mt-4" style={{ color: 'var(--text-3)' }}>
+                Farmulya is a brand of Esteem Automation Labs.
+              </p>
             </div>
           </div>
         </section>
