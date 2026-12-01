@@ -31,8 +31,11 @@ const Footer = () => {
         >
           +91 {WA_NUMBER.slice(2, 7)} {WA_NUMBER.slice(7)} · farmulya.in
         </a>
+        <p className="text-xs text-[#CFCFCF]">
+          Farmulya is a brand of Esteem Automation Labs.
+        </p>
         <p className="font-mono text-xs text-[#A3A3A3]">
-          © {new Date().getFullYear()} Farmulya · {language === 'gu' ? (
+          © 2026 Esteem Automation Labs · {language === 'gu' ? (
             <span className="font-gujarati">અમે ઉપજ સુધારા ની ગેરંટી નથી આપતા.</span>
           ) : "We don't guarantee yield improvement."}
         </p>
